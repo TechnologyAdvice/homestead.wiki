@@ -14,4 +14,16 @@ Still in the same folder `cd ~/Laravel`, run `laravel new ms-? --force`
 Move into repo folder `cd ~/Laravel/ms-?`, commit files `git add . && git commit -m "Initial Laravel Project"` and push to GitHub `git push`
 
 ### Step 6
-Update https://github.com/TechnologyAdvice/homestead/blob/master/readme.md with this new Microservice's details!
+Update new project from ms-template repo...
+```
+cd ~/Laravel/ms-? && rm -rf *
+cd ~/Laravel/ms-template
+git checkout master
+git pull origin master
+cd ~/Laravel
+cp -pR ms-template/* ms-?
+```
+... and then `git add . && git commit -m "Update from ms-template"` and push to GitHub `git push`
+
+### Step 7
+Apply customization to new project, then `git add . && git commit -m "Add customizations"` and push to GitHub `git push` 
