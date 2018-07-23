@@ -27,3 +27,6 @@ cp -pR ms-template/* ms-?
 
 ### Step 7
 Apply customization to new project, then `git add . && git commit -m "Add customizations"` and push to GitHub `git push` 
+
+### Step 8 
+Update ms-template and build-ms repos with new Microservice
