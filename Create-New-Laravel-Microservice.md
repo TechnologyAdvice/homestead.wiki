@@ -22,6 +22,16 @@ git checkout master
 git pull origin master
 cd ~/Laravel
 cp -pR ms-template/* ms-?
+cp -p ms-template/.babelrc ms-?/
+cp -p ms-template/.env ms-?/
+cp -p ms-template/.env.example ms-?/
+cp -p ms-template/.env.travis ms-?/
+cp -p ms-template/.eslintrc.js ms-?/
+cp -p ms-template/.gitignore ms-?/
+cp -p ms-template/.php_cs.dist ms-?/
+cp -p ms-template/.stylelintrc.json ms-?/
+cp -p ms-template/.travis.yml ms-?/
+cd ms-?
 ```
 ... and then `git add . && git commit -m "Update from ms-template"` and push to GitHub `git push`
 
