@@ -38,8 +38,6 @@ cp -p ms-template/.travis.yml ms-?/
 cd ms-?
 git add .
 git rm .editorconfig
-git rm supervisord.log
-git rm supervisord.pid
 git rm template-art.txt
 ```
 ... and then `git commit -m "Update from ms-template"` and push to GitHub `git push`
