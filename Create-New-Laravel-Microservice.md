@@ -43,7 +43,10 @@ git rm template-art.txt
 ... and then `git commit -m "Update from ms-template"` and push to GitHub `git push`
 
 ### Step 7
-Apply customization to new project, then `git add . && git commit -m "Add customizations"` and push to GitHub `git push` 
+Update MS-Template with `ms-?`, run customized `ms-auto-all.sh` (for just `ms-?` on `master` without committing or a new PR). Apply customizations to new project, then `git add . && git commit -m "Add customizations"` and push to GitHub `git push` 
 
 ### Step 8 
-Update ms-template and build-ms repos with new Microservice
+Update ms-template (with final changes to be committed) and build-ms repos with new Microservice
+
+### Step 9 
+Create `staging` branch and setup GitHub, TravisCI and CodeClimate with appropriate settings
